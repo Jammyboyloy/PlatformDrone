@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "Poppins";
+  src: url("@/assets/fonts/Poppins-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Hanuman";
+  src: url("@/assets/fonts/Hanuman-Regular.ttf") format("truetype");
+}
+
+body {
+  font-family: "Poppins", "Hanuman", sans-serif !important;
+}
